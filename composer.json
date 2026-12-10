@@ -1,0 +1,17 @@
+{
+    "name": "tatjana/new-project",
+    "repositories": [
+        {
+            "type": "path",
+            "url": "../chocolate-library"
+        }
+    ],
+    "require": {
+        "tatjana/chocolate-library": "@dev"
+    },
+    "autoload": {
+        "psr-4": {
+            "Student\\Chocolate\\": "src/"
+        }
+    }
+}
